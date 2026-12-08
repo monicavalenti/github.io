@@ -678,20 +678,36 @@
 
     /* ——— FOOTER ——— */
     footer {
-      padding: 40px 0;
+      padding: 24px 0;
       border-top: 1px solid rgba(201,168,76,0.1);
       text-align: center;
       font-size: 0.88rem;
       color: var(--text-muted);
     }
 
+    footer p {
+      margin: 0;
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+
+    footer p + p,
+    footer .footer-links {
+      margin-top: 6px;
+    }
+
     footer a {
       color: var(--gold);
     }
 
+    .footer-links a {
+      display: inline-block;
+      padding: 4px 0;
+    }
+
     .age-notice {
       display: inline-block;
-      margin-top: 12px;
+      margin-top: 6px;
       padding: 4px 12px;
       border: 1px solid rgba(139,58,58,0.5);
       border-radius: 4px;
@@ -1169,30 +1185,15 @@
   <footer>
     <div class="container">
       <p>© 2026 Моника Валенти · «Моника. Алхимия дна»</p>
-      
-      <p style="margin-top: 16px; line-height: 1.7;">
-        <strong>Контакты:</strong><br>
-        Email: <a href="mailto:monicavalenti@proton.me">monicavalenti@proton.me</a>
-      </p>
-
-      <p style="margin-top: 12px; line-height: 1.7;">
-        <strong>Реквизиты:</strong><br>
-        ИП Крюкова Ярославна Валерьевна<br>
-        ИНН 010512395823<br>
-        ОГРНИП 317774600609291
-      </p>
-
-      <p style="margin-top: 12px; line-height: 1.7;">
-        <strong>Доставка:</strong><br>
-        После успешной оплаты файлы выбранного формата доступны для скачивания в платной части товара на Lava.top и в разделе «Мои покупки».
-      </p>
-
-      <p style="margin-top: 16px;">
-        <a href="oferta.html" style="color: var(--gold);">Публичная оферта</a>
-        &nbsp;·&nbsp;
-        <a href="privacy.html" style="color: var(--gold);">Политика конфиденциальности</a>
-      </p>
-
+      <p><a href="mailto:monicavalenti@proton.me">monicavalenti@proton.me</a></p>
+      <p>ИП Крюкова Ярославна Валерьевна</p>
+      <p>ИНН 010512395823 · ОГРНИП 317774600609291</p>
+      <p>Оплата и получение цифровых материалов через Lava.top</p>
+      <nav class="footer-links" aria-label="Юридическая информация">
+        <a href="oferta.html">Публичная оферта</a>
+        <span aria-hidden="true"> · </span>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </nav>
       <div class="age-notice">18+</div>
     </div>
   </footer>
