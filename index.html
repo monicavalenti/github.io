@@ -940,6 +940,18 @@
     @media(max-width:900px){.hero-cover{order:1}.book-choice{margin-inline:auto}.hero{padding-top:96px}.hero-badge{font-size:11px;letter-spacing:1px}.hero-grid{grid-template-columns:minmax(0,1fr)}}
     @media(max-width:450px){header .logo{font-size:12px;letter-spacing:1px}header .header-cta{white-space:nowrap;padding:9px 10px}.hero .hero-badge{margin-bottom:14px}.book-choice .btn-primary{font-size:16px}}
   .choice-stats{display:block;color:#dbd1c2;font:14px/1.5 Manrope,sans-serif;margin:12px auto 20px;max-width:415px}.choice-stats input{accent-color:#c9a84c;width:16px;height:16px;vertical-align:middle}.choice-stats a{color:var(--gold-light);text-decoration:underline}.age-gate-card{max-height:92dvh;overflow-y:auto}
+      .mobile-opening { display:none }
+    @media (max-width:900px) {
+      .desktop-opening { display:none }
+      .hero-desc.mobile-opening { display:block; font-size:16px; line-height:1.45; margin:0 auto 18px }
+      .hero h1 { margin-bottom:14px }
+    }
+    @media (max-width:360px) {
+      .hero { padding-top:80px }
+      .hero-desc.mobile-opening { font-size:15px; line-height:1.4; margin-bottom:12px }
+      .edition-files { font-size:14px; line-height:1.4; margin-bottom:10px }
+      .hero h1 { margin-bottom:10px }
+    }
   </style>
 </head>
 <body class="age-locked">
@@ -982,9 +994,10 @@
             Книга основана на реальных событиях · 18+
           </div>
           <h1>Моника<span class="dot">.</span><br>Алхимия дна</h1>
+          <p class="hero-desc mobile-opening">Четыре года я жила на грани — там, где страсть превращается в зависимость, а свобода незаметно становится новой клеткой.</p>
           <div class="book-choice">
             <p class="edition">Аудио + текст</p>
-            <p class="edition-files">Голос автора · M4A, EPUB и PDF</p>
+            <p class="edition-files">За 1 490 ₽ вы получите электронную книгу и полную аудиокнигу в исполнении автора.</p>
             <a class="btn-primary" href="https://app.lava.top/products/20fe9d42-fa2b-4794-a75b-3680c7d34074">Купить комплект за 1 490 ₽</a>
             <div class="singles">
               <a href="https://app.lava.top/products/e8e73f73-e90a-444f-b5a0-2748fcbc1820">Аудио · 990 ₽</a>
@@ -993,8 +1006,8 @@
             <div class="listen">Бесплатный фрагмент · Глава 31 «Тишина»<audio aria-label="Глава 31 в исполнении Моники Валенти" controls preload="none" src="./monica-31.m4a"></audio></div>
           </div>
           <p class="hero-desc">
-            Четыре года я жила на грани — там, где страсть превращается в зависимость, а свобода незаметно
-            становится новой клеткой. Трещина в потолке съёмной квартиры однажды отозвалась трещиной внутри меня
+            <span class="desktop-opening">Четыре года я жила на грани — там, где страсть превращается в зависимость, а свобода незаметно
+            становится новой клеткой.</span> Трещина в потолке съёмной квартиры однажды отозвалась трещиной внутри меня
             самой — и привела туда, куда «приличные женщины» не заглядывают. Днём — деловые костюмы, кредиты,
             кассовые разрывы. Ночью — клуб, новое имя, новая кожа. Я называла это свободой. Пока пробудившийся во
             мне голод не начал управлять мной самой.
